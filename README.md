@@ -19,7 +19,7 @@ A lightweight, powerful Google Apps Script library for interacting with Google's
 
 1. Open your Google Apps Script project.
 2. Go to **Project Settings** > **Script ID**.
-3. (Alternatively) If using this as a library, add the Library ID: `1Afd9nLsjiIC_B-OKXdmYM9fFzBUM2YqkLuISVE7z7ABuHh2GxpBFIvdw`.
+3. (Alternatively) If using this as a library, add the Script ID: `1Afd9nLsjiIC_B-OKXdmYM9fFzBUM2YqkLuISVE7z7ABuHh2GxpBFIvdw` and select version **1**.
 
 ## Quick Start
 
