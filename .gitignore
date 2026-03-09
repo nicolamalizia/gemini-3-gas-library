@@ -1,0 +1,9 @@
+# Clasp
+.clasp.json
+
+# Dependencies (if you add them later)
+node_modules/
+package-lock.json
+
+# Environment
+.env
